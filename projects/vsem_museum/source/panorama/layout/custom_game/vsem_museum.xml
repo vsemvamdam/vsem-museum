@@ -1,0 +1,22 @@
+<root>
+<styles><include src="file://{resources}/styles/custom_game/vsem_museum.css"/></styles>
+<Panel class="Root">
+<Panel id="Live" class="Live Hidden" hittest="false">
+<Label class="Score" text="{s:line}"/><Label text="{s:sub}"/><Label class="Hint" text="{s:tip}"/>
+</Panel>
+<Panel id="Menu" class="Menu Hidden">
+<Panel class="Top">
+<Label class="Brand" text="VSEM     /     MUSEUM"/>
+<Button id="Lang"><Label text="{s:locale}"/></Button><Button id="Close"><Label text="×"/></Button>
+</Panel>
+<Label class="Heading" text="{s:head}"/><Label class="Detail" text="{s:sub}"/>
+<Panel id="Row0" class="Row"><Button id="Key0"><Label text="{s:v0}"/></Button><Button id="Key1"><Label text="{s:v1}"/></Button></Panel>
+<Panel id="Row1" class="Row"><Button id="Key2"><Label text="{s:v2}"/></Button><Button id="Key3"><Label text="{s:v3}"/></Button></Panel>
+<Panel id="Row2" class="Row"><Button id="Key4"><Label text="{s:v4}"/></Button><Button id="Key5"><Label text="{s:v5}"/></Button></Panel>
+<Panel id="Row3" class="Row"><Button id="Key6"><Label text="{s:v6}"/></Button><Button id="Key7"><Label text="{s:v7}"/></Button></Panel>
+<Panel id="Row4" class="Row"><Button id="Key8"><Label text="{s:v8}"/></Button><Button id="Key9"><Label text="{s:v9}"/></Button></Panel>
+<Panel id="Row5" class="Row"><Button id="Key10"><Label text="{s:v10}"/></Button><Button id="Key11"><Label text="{s:v11}"/></Button></Panel>
+<Label class="Foot" text="{s:foot}"/>
+</Panel>
+</Panel>
+</root>

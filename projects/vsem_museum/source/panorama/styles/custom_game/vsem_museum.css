@@ -1,0 +1,31 @@
+.Root { width:100%; height:100%; }
+Label { font-family:Stratum2; font-weight:bold; color:#fff1d4; vertical-align:center; font-size:21px; }
+.Menu { vertical-align:center; margin-left:4%; flow-children:down; background-color:#15151cfa;
+  padding:23px 25px 19px 25px; width:644px; border:1px solid #574947; border-top:5px solid #faca75; }
+.Menu.Compact { width:466px; margin-left:2%; }
+.Top,.Row { flow-children:right; width:100%; }
+.Top { height:46px; }
+.Brand { color:#faca75; width:458px; font-size:22px; letter-spacing:2px; }
+.Compact .Brand { width:282px; font-size:19px; }
+Button { background-color:#393641; vertical-align:center; height:44px; width:56px; margin-right:7px; }
+Button:hover { background-color:#574947; }
+Button Label { vertical-align:center; horizontal-align:center; }
+.Hot { background-color:#faca75; }
+.Hot Label { color:#15151c; }
+.Hot:hover { background-color:#fff1d4; }
+.Heading { margin-top:13px; font-size:40px; height:53px; width:100%; }
+.Compact .Heading { font-size:27px; }
+.Detail { font-size:20px; color:#82dbce; width:100%; height:59px; font-weight:normal; }
+.Row { height:59px; }
+.Row Button { width:290px; height:51px; }
+.Row Button Label { font-size:21px; }
+.Compact .Row { height:53px; }
+.Compact .Row Button { width:201px; height:46px; }
+.Compact .Row Button Label { font-size:19px; }
+.Foot { margin-top:12px; color:#fff1d4; width:100%; height:41px; font-size:18px; font-weight:normal; }
+.Live { horizontal-align:center; vertical-align:bottom; margin-bottom:11%; flow-children:down;
+  padding:10px 24px 11px 24px; background-color:#15151ce8; border-left:4px solid #faca75; }
+.Live Label { horizontal-align:center; font-size:19px; }
+.Live .Score { font-size:25px; color:#faca75; }
+.Live .Hint { color:#82dbce; margin-top:3px; font-size:17px; }
+.Hidden { visibility:collapse; }

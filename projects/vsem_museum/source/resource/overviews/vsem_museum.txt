@@ -1,0 +1,8 @@
+"vsem_museum"
+{
+ "material" "overviews/vsem_museum"
+ "pos_x" "-2304.0"
+ "pos_y" "3041.5"
+ "scale" "4.5"
+ "rotate" "0"
+}

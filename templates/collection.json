@@ -1,0 +1,2102 @@
+{
+ "10_year_coin": [
+  5.2558,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "5_year_coin": [
+  5.2558,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "atlanta_pickem_2017_bronze": [
+  5.3214,
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "atlanta_pickem_2017_gold": [
+  5.3214,
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "atlanta_pickem_2017_silver": [
+  5.3214,
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "aus2025_coin_bronze": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "aus2025_coin_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "aus2025_coin_gold": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "aus2025_coin_silver": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "blast_pickem_2023_bronze": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "blast_pickem_2023_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "blast_pickem_2023_gold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "blast_pickem_2023_silver": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "bloodhound_bronze": [
+  4.2306,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "bloodhound_gold": [
+  4.2306,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "bloodhound_silver": [
+  4.2306,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "boston_pickem_2018_bronze": [
+  5.3214,
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "boston_pickem_2018_gold": [
+  5.3214,
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "boston_pickem_2018_silver": [
+  5.3214,
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "bravo_bronze_01": [
+  5.2698,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "bravo_gold_01": [
+  5.2813,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "bravo_silver_01": [
+  5.2697,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "breakout_bronze_01": [
+  5.4977,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "breakout_gold_01": [
+  5.4977,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "breakout_silver_01": [
+  5.4977,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bud2025_coin_bronze": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bud2025_coin_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bud2025_coin_gold": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bud2025_coin_silver": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cluj_fantasy_2015_bronze": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cluj_fantasy_2015_gold": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cluj_fantasy_2015_silver": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cluj_pickem_2015_bronze": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cluj_pickem_2015_gold": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cluj_pickem_2015_silver": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "coin_anniversary_10_year": [
+  13.0819,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "coin_csgo": [
+  5.1385,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "col2015_trophy_champion": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "col2015_trophy_finalist": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "col2015_trophy_quarterfinalist": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "col2015_trophy_semifinalist": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_aces_high": [
+  3.8747,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "collectible_pin_baggage": [
+  4.8715,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_bloodhound": [
+  4.7668,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_bravo": [
+  4.9175,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "collectible_pin_brigadier_general": [
+  4.4482,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_cache": [
+  4.8829,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "collectible_pin_canals": [
+  4.989,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_chroma": [
+  4.5264,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "collectible_pin_cobblestone": [
+  5.4168,
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_death_sentence": [
+  4.9348,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_dust2": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_easy_peasy": [
+  4.9634,
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_guardian": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_guardian_2": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_guardian_3": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_guardianelite": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_howl": [
+  4.4633,
+  0.0,
+  0.0,
+  -0.0
+ ],
+ "collectible_pin_hydra": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_inferno": [
+  5.132,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_inferno_2": [
+  5.132,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_italy": [
+  4.9591,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_militia": [
+  4.9786,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_mirage": [
+  4.5264,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "collectible_pin_nuke": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_office": [
+  4.9102,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_overpass": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_phoenix": [
+  4.9306,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "collectible_pin_tactics": [
+  4.8338,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "collectible_pin_train": [
+  4.9164,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_valeria": [
+  4.8984,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_victory": [
+  4.906,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "collectible_pin_welcome_to_the_clutch": [
+  4.0673,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "collectible_pin_wildfire": [
+  4.9787,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne2026_coin_bronze": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne2026_coin_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne2026_coin_gold": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne2026_coin_silver": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne_fantasy_2016_bronze": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_fantasy_2016_gold": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_fantasy_2016_silver": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_pickem_2015_bronze": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_pickem_2015_gold": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_pickem_2015_silver": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_pickem_2016_bronze": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_pickem_2016_gold": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_pickem_2016_silver": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_prediction_bronze": [
+  3.3965,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_prediction_gold": [
+  3.3965,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_prediction_plaque_bronze": [
+  6.8312,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne_prediction_plaque_gold": [
+  6.8312,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne_prediction_plaque_silver": [
+  6.8312,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne_prediction_silver": [
+  3.3965,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "cologne_trophy_champion": [
+  5.3058,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne_trophy_finalist": [
+  5.3058,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne_trophy_quarterfinalist": [
+  5.3058,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cologne_trophy_semifinalist": [
+  5.3058,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cupcake_10_year": [
+  4.537,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "dhw_2014_champion": [
+  3.1162,
+  0.0871,
+  -0.0116,
+  0.1201
+ ],
+ "dhw_2014_finalist": [
+  3.1162,
+  0.0871,
+  -0.0116,
+  0.1201
+ ],
+ "dhw_2014_pickem_bronze": [
+  4.75,
+  0.0,
+  -0.0163,
+  0.0296
+ ],
+ "dhw_2014_pickem_gold": [
+  4.75,
+  0.0,
+  -0.0201,
+  0.0296
+ ],
+ "dhw_2014_pickem_silver": [
+  4.75,
+  0.0,
+  -0.0163,
+  0.0296
+ ],
+ "dhw_2014_quarterfinalist": [
+  3.1162,
+  0.0871,
+  -0.0116,
+  0.1201
+ ],
+ "dhw_2014_semifinalist": [
+  3.1162,
+  0.0871,
+  -0.0116,
+  0.1201
+ ],
+ "dreamhack_trophy_champion": [
+  3.6296,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "dreamhack_trophy_finalist": [
+  3.6296,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "dreamhack_trophy_quarterfinalist": [
+  3.6296,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "dreamhack_trophy_semifinalist": [
+  3.6296,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "iem_pickem_2022_bronze": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "iem_pickem_2022_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "iem_pickem_2022_gold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "iem_pickem_2022_silver": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "kat_2015_pickem_bronze": [
+  4.413,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "kat_2015_pickem_gold": [
+  4.413,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "kat_2015_pickem_silver": [
+  4.413,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "katowice2015_trophy_champion": [
+  4.6446,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "katowice2015_trophy_finalist": [
+  4.6446,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "katowice2015_trophy_quarterfinalist": [
+  4.6446,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "katowice2015_trophy_semifinalist": [
+  4.6446,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "katowice_pickem_2019_bronze": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "katowice_pickem_2019_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "katowice_pickem_2019_gold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "katowice_pickem_2019_silver": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "katowice_trophy_champion": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "katowice_trophy_finalist": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "katowice_trophy_quarterfinalist": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "katowice_trophy_semifinalist": [
+  5.4463,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "krakow_pickem_2017_bronze": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "krakow_pickem_2017_gold": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "krakow_pickem_2017_silver": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "london_pickem_2018_bronze": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "london_pickem_2018_gold": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "london_pickem_2018_silver": [
+  4.7206,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_abbey": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_agency": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_ali": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_anubis": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_apollo": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_backalley": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_basalt": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_bazaar": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_biome": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_blackgold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_blagai": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_boyard": [
+  5.6625,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "maptoken_breach": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_cache": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_calavera": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_castle": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_chalice": [
+  5.6625,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "maptoken_chinatown": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_chlorine": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_climb": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_coast": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_county": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_crete": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_cruise": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_downtown": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_elysion": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_ember": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_empire": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_engage": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_extraction": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_facade": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_favela": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_frostbite": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_grind": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_guard": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_gwalior": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_hive": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_insertion": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_insertion2": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_iris": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_jungle": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_library": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_log": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_marquis": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_mikla": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_mist": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_mocha": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_motel": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_museum": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_mutiny": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_overgrown": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_pitstop": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_prime": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_rails": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_ravine": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_resort": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_royal": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_ruby": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_ruins": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_rush": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_santorini": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_seaside": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_season": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_siege": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_studio": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_subzero": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_swamp": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_thunder": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_tulip": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_tuscan": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_vineyard": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_workout": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "maptoken_zoo": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "mlg_fantasy_2016_bronze": [
+  5.4087,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "mlg_fantasy_2016_gold": [
+  5.4087,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "mlg_fantasy_2016_silver": [
+  5.4087,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "mlg_pickem_2016_bronze": [
+  5.4087,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "mlg_pickem_2016_gold": [
+  5.4087,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "mlg_pickem_2016_silver": [
+  5.4087,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_10_bronze": [
+  5.2567,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_10_gold": [
+  5.2567,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_10_platinum": [
+  5.2567,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_10_silver": [
+  5.2567,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_11_bronze": [
+  4.8067,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_11_gold": [
+  4.8067,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_11_platinum": [
+  4.8067,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_11_silver": [
+  4.8067,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_7_bronze": [
+  5.2698,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_7_gold": [
+  5.2813,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_7_silver": [
+  5.2697,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_8_bronze": [
+  5.2813,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_8_gold": [
+  5.2813,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_8_platinum": [
+  5.2813,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_8_silver": [
+  5.2813,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "operation_9_bronze": [
+  5.8682,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_9_gold": [
+  5.8682,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_9_platinum": [
+  5.8682,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "operation_9_silver": [
+  5.8682,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "payback_bronze_01": [
+  5.2698,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "payback_gold_01": [
+  5.2813,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "payback_silver_01": [
+  5.2697,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2021_bronze": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2021_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "pgl_pickem_2021_gold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2021_silver": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2022_bronze": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2022_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "pgl_pickem_2022_gold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2022_silver": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2024_bronze": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2024_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "pgl_pickem_2024_gold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "pgl_pickem_2024_silver": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "phoenix_bronze_01": [
+  5.2698,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "phoenix_gold_01": [
+  5.2813,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "phoenix_silver_01": [
+  5.2697,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "prime_badge": [
+  4.8727,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "pw_pickem_2024_bronze": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "pw_pickem_2024_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "pw_pickem_2024_gold": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "pw_pickem_2024_silver": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2015": [
+  4.332,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2015_2": [
+  4.332,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2016_lvl1": [
+  4.5824,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2016_lvl2": [
+  4.5824,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2016_lvl3": [
+  4.5824,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2016_lvl4": [
+  4.5824,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2016_lvl5": [
+  4.5824,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2016_lvl6": [
+  4.5824,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2017_lvl1": [
+  4.3097,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2017_lvl2": [
+  4.3097,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2017_lvl3": [
+  4.3097,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2017_lvl4": [
+  4.3097,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2017_lvl5": [
+  4.3097,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2017_lvl6": [
+  4.3097,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2017_lvl7": [
+  4.3097,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2018_lvl1": [
+  3.7925,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2018_lvl2": [
+  3.7925,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2018_lvl3": [
+  3.7925,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2018_lvl4": [
+  3.7925,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2018_lvl5": [
+  3.7925,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2018_lvl6": [
+  3.7925,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2019_lvl1": [
+  4.6829,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2019_lvl2": [
+  4.6829,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2019_lvl3": [
+  4.6829,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2019_lvl4": [
+  4.6829,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2019_lvl5": [
+  4.6829,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2019_lvl6": [
+  4.6829,
+  -0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2020_lvl1": [
+  4.0229,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2020_lvl2": [
+  4.0229,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2020_lvl3": [
+  4.0229,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2020_lvl4": [
+  4.0229,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2020_lvl5": [
+  4.0229,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2020_lvl6": [
+  4.0229,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2021_lvl1": [
+  4.1188,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2021_lvl2": [
+  4.1188,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2021_lvl3": [
+  4.1188,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2021_lvl4": [
+  4.1188,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2021_lvl5": [
+  4.1188,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2021_lvl6": [
+  4.1188,
+  0.0,
+  -0.0,
+  -0.0
+ ],
+ "service_medal_2022_lvl1": [
+  4.7142,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2022_lvl2": [
+  4.7142,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2022_lvl3": [
+  4.7142,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2022_lvl4": [
+  4.7142,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2022_lvl5": [
+  4.7142,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2022_lvl6": [
+  4.7142,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2023_lvl1": [
+  4.7331,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2023_lvl2": [
+  4.7331,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2023_lvl3": [
+  4.7331,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2023_lvl4": [
+  4.7331,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2023_lvl5": [
+  4.7331,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2023_lvl6": [
+  4.7331,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "service_medal_2024_lvl1": [
+  4.1554,
+  -0.0149,
+  0.4937,
+  -0.4661
+ ],
+ "service_medal_2024_lvl2": [
+  4.1554,
+  -0.0149,
+  0.4937,
+  -0.4661
+ ],
+ "service_medal_2024_lvl3": [
+  4.1554,
+  -0.0149,
+  0.4937,
+  -0.4661
+ ],
+ "service_medal_2024_lvl4": [
+  4.1554,
+  -0.0149,
+  0.4937,
+  -0.4661
+ ],
+ "service_medal_2024_lvl5": [
+  4.1554,
+  -0.0149,
+  0.4937,
+  -0.4661
+ ],
+ "service_medal_2024_lvl6": [
+  4.1554,
+  -0.0149,
+  0.4937,
+  -0.4661
+ ],
+ "service_medal_2025_lvl1": [
+  3.8472,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2025_lvl2": [
+  3.8472,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "service_medal_2025_lvl3": [
+  3.8439,
+  -0.0758,
+  -0.0,
+  -0.0676
+ ],
+ "service_medal_2025_lvl4": [
+  3.8439,
+  -0.0758,
+  -0.0,
+  -0.0676
+ ],
+ "service_medal_2025_lvl5": [
+  3.8439,
+  -0.0758,
+  -0.0,
+  -0.0676
+ ],
+ "service_medal_2025_lvl6": [
+  3.8439,
+  -0.0758,
+  -0.0,
+  -0.0676
+ ],
+ "service_medal_2026_lvl1": [
+  4.6408,
+  0.0599,
+  -0.0,
+  -0.08
+ ],
+ "service_medal_2026_lvl2": [
+  4.6408,
+  0.0599,
+  -0.0,
+  -0.08
+ ],
+ "service_medal_2026_lvl3": [
+  4.6408,
+  0.0599,
+  -0.0,
+  -0.08
+ ],
+ "service_medal_2026_lvl4": [
+  4.6408,
+  0.0599,
+  -0.0,
+  -0.08
+ ],
+ "service_medal_2026_lvl5": [
+  4.6408,
+  0.0599,
+  -0.0,
+  -0.08
+ ],
+ "service_medal_2026_lvl6": [
+  4.6408,
+  0.0599,
+  -0.0,
+  -0.08
+ ],
+ "service_medal_2027_lvl1": [
+  4.786,
+  -0.0018,
+  0.1617,
+  -0.1306
+ ],
+ "service_medal_2027_lvl2": [
+  4.786,
+  -0.0018,
+  0.1617,
+  -0.1306
+ ],
+ "service_medal_2027_lvl3": [
+  4.786,
+  -0.0018,
+  0.1617,
+  -0.1306
+ ],
+ "service_medal_2027_lvl4": [
+  4.786,
+  -0.0018,
+  0.1617,
+  -0.1306
+ ],
+ "service_medal_2027_lvl5": [
+  4.786,
+  -0.0018,
+  0.1617,
+  -0.1306
+ ],
+ "service_medal_2027_lvl6": [
+  4.786,
+  -0.0018,
+  0.1617,
+  -0.1306
+ ],
+ "singapore2026_coin_bronze": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "singapore2026_coin_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "singapore2026_coin_gold": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "singapore2026_coin_silver": [
+  5.6625,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "starladder_pickem_2019_bronze": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "starladder_pickem_2019_crystal": [
+  5.6239,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "starladder_pickem_2019_gold": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "starladder_pickem_2019_silver": [
+  5.6625,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "trophy_majors": [
+  4.2409,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "trophy_majors_finalists": [
+  4.2409,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "vanguard_bronze": [
+  3.1962,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "vanguard_gold": [
+  3.1962,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "vanguard_silver": [
+  3.1962,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "premier_seasons/premier_season_1_coin_eg": [
+  3.2289,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "premier_seasons/premier_season_2_coin_eg": [
+  3.2289,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "premier_seasons/premier_season_3_coin_eg": [
+  3.2289,
+  0.0,
+  -0.0075,
+  0.0
+ ],
+ "premier_seasons/premier_season_4_coin_eg": [
+  3.2289,
+  0.0,
+  -0.0142,
+  0.0
+ ],
+ "premier_seasons/premier_season_5_coin_eg": [
+  3.2289,
+  0.0,
+  -0.0056,
+  0.0
+ ],
+ "trophy_cs2/trophy_cs2_champions": [
+  4.2874,
+  -0.0252,
+  0.0,
+  0.6683
+ ],
+ "trophy_cs2/trophy_cs2_finalists": [
+  4.2874,
+  -0.0252,
+  0.0,
+  0.6683
+ ]
+}
