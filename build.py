@@ -85,7 +85,14 @@ def main():
     parser.add_argument('--sdk',type=Path,help='Folder containing game and content')
     parser.add_argument('--only',choices=NAMES)
     parser.add_argument('--out',type=Path)
+    parser.add_argument('--local',action='store_true',help='Produce a standalone build with release.json')
+    parser.add_argument('--version',help='Explicit X.Y.Z version for --local')
     args=parser.parse_args()
+    if args.local != bool(args.version):
+        parser.error('--local and --version X.Y.Z are required together')
+    if args.local:
+        from trio_installer import version
+        version(args.version)
     steam,_=active()
     installed=(args.sdk or steam/'steamapps/common/Counter-Strike Global Offensive').resolve(strict=True)
     stamp=datetime.now().strftime('%Y%m%d-%H%M%S')
@@ -96,4 +103,7 @@ def main():
         sdk=sdk_workspace(installed,Path(d))
         for kind in [args.only] if args.only else NAMES:
             build(kind,sdk,out,logs)
+            if args.local:
+                from trio_installer import write_manifest
+                write_manifest(kind,out,args.version)
 if __name__=='__main__':main()
